@@ -16,7 +16,7 @@ import com.karflex.app.databinding.ItemHistoryBinding
 import com.karflex.app.home.myrental.RentalDiff
 import com.karflex.app.home.myrental.bind
 
-/** Rental History rows (US-09). Status is shown as text plus a colored dot: Active green, Completed gray. */
+/** Rental History rows. Status is shown as text plus a colored dot: Active green, Completed gray. */
 class HistoryAdapter(
     private val imageLoader: ImageLoader,
 ) : ListAdapter<RentalWithVehicle, HistoryAdapter.ViewHolder>(RentalDiff) {

@@ -35,7 +35,7 @@ import kotlinx.coroutines.withContext
 import java.time.LocalDate
 import java.util.Locale
 
-/** US-07: the logged-in user's Active rentals, with Update duration and Cancel. */
+/** The logged-in user's Active rentals, with Update duration and Cancel. */
 class MyRentalFragment : Fragment() {
     private var binding: FragmentMyRentalBinding? = null
     private var adapter: MyRentalAdapter? = null

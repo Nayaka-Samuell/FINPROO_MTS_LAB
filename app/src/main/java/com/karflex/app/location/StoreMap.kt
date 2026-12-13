@@ -1,7 +1,7 @@
 package com.karflex.app.location
 
 /**
- * Map data for the Store Location page (US-10, ADR-011). Pure Kotlin so it is unit tested.
+ * Map data for the Store Location page. Pure Kotlin so it is unit tested.
  * Coordinates are (latitude, longitude); GeoJSON below uses [longitude, latitude] as the spec requires.
  */
 object StoreMap {

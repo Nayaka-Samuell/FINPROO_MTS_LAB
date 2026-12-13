@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- US-10 Store Location: toolbar + OpenStreetMap (MapLibre) with the store marker and Jabodetabek area. -->
+<!-- Store Location: toolbar + OpenStreetMap (MapLibre) with the store marker and Jabodetabek area. -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/location_root"

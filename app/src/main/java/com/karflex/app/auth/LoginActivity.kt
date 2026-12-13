@@ -30,7 +30,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-/** US-02: check credentials, then send a 4-digit OTP by SMS and open the OTP screen. */
+/** Check credentials, then send a 4-digit OTP by SMS and open the OTP screen. */
 class LoginActivity : AppCompatActivity() {
     private lateinit var binding: ActivityLoginBinding
     private lateinit var authenticator: LoginAuthenticator

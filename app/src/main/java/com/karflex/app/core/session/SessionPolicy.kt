@@ -8,7 +8,7 @@ data class SessionData(
 )
 
 /**
- * Session limits agreed in docs/BRIEF.md (ADR-006). Pure logic so the edges can be unit tested.
+ * Session limits: 3 days idle, 7 days absolute. Pure logic so the edges can be unit tested.
  */
 object SessionPolicy {
     private const val DAY_MILLIS = 24 * 60 * 60 * 1000L
@@ -21,7 +21,7 @@ object SessionPolicy {
     ): Boolean =
         session.userId > 0 &&
             session.lastActiveAtMillis >= session.createdAtMillis &&
-            // Clock moved backwards (T-09): treat as invalid instead of extending the session.
+            // Clock moved backwards: treat as invalid instead of extending the session.
             nowMillis >= session.lastActiveAtMillis &&
             nowMillis - session.createdAtMillis <= ABSOLUTE_LIMIT_MILLIS &&
             nowMillis - session.lastActiveAtMillis <= IDLE_LIMIT_MILLIS

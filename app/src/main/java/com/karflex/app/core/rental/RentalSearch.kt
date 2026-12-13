@@ -2,7 +2,7 @@ package com.karflex.app.core.rental
 
 import com.karflex.app.data.model.RentalWithVehicle
 
-/** Rental History search (US-09): case-insensitive match on the vehicle name. Pure, so it is unit tested. */
+/** Rental History search: case-insensitive match on the vehicle name. Pure, so it is unit tested. */
 object RentalSearch {
     fun filter(
         rentals: List<RentalWithVehicle>,

@@ -35,7 +35,7 @@ class RentalRepository(
     private val dbHelper: KarFlexDbHelper,
 ) {
     /**
-     * Flips every Active rental whose period has passed to Completed (ARCHITECTURE "Logic inti").
+     * Flips every Active rental whose period has passed to Completed.
      * Run before reading any list that shows rental state. Rows with a malformed StartDate are left alone.
      */
     fun completeExpired(today: LocalDate) {
@@ -65,8 +65,8 @@ class RentalRepository(
     }
 
     /**
-     * Rents a vehicle starting today (US-06). The "already rented?" check and the insert run in one
-     * exclusive transaction, so double taps or two users at once cannot create two Active rentals (T-14).
+     * Rents a vehicle starting today. The "already rented?" check and the insert run in one
+     * exclusive transaction, so double taps or two users at once cannot create two Active rentals.
      */
     fun rent(
         vehicleId: Long,
@@ -98,7 +98,7 @@ class RentalRepository(
             }
         }
 
-    /** The user's Active rentals, newest first (US-07). Expired ones are completed first. */
+    /** The user's Active rentals, newest first. Expired ones are completed first. */
     fun getActiveForUser(
         userId: Long,
         today: LocalDate,
@@ -110,7 +110,7 @@ class RentalRepository(
         )
     }
 
-    /** All of the user's rentals, Active and Completed, newest first (US-09). Expired ones are completed first. */
+    /** All of the user's rentals, Active and Completed, newest first. Expired ones are completed first. */
     fun getAllForUser(
         userId: Long,
         today: LocalDate,
@@ -120,8 +120,8 @@ class RentalRepository(
     }
 
     /**
-     * Changes the duration of one of the user's Active rentals, then re-checks completion (PRD US-07).
-     * The `UserID` condition means another user's rental id simply matches nothing (T-06).
+     * Changes the duration of one of the user's Active rentals, then re-checks completion.
+     * The `UserID` condition means another user's rental id simply matches nothing.
      */
     fun updateDuration(
         rentalId: Long,

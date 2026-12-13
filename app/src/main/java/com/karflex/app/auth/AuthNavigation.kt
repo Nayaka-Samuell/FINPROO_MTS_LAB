@@ -4,10 +4,10 @@ import android.app.Activity
 import android.content.Intent
 import com.karflex.app.home.HomeActivity
 
-/** Opens Home as the only screen in the task, so Back cannot return to Login/OTP (US-04). */
+/** Opens Home as the only screen in the task, so Back cannot return to Login/OTP. */
 fun Activity.openHomeClearingTask() = openClearingTask(HomeActivity::class.java)
 
-/** Opens Login as the only screen in the task, so Back cannot return to Home (US-08). */
+/** Opens Login as the only screen in the task, so Back cannot return to Home. */
 fun Activity.openLoginClearingTask() = openClearingTask(LoginActivity::class.java)
 
 private fun Activity.openClearingTask(target: Class<out Activity>) {

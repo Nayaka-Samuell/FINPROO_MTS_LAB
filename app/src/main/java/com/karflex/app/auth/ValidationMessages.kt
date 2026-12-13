@@ -10,7 +10,7 @@ private fun Context.plural(
     count: Int,
 ): String = resources.getQuantityString(id, count, count)
 
-/** Maps a pure validation error to user-facing copy (docs/DESIGN.md: what is wrong + how to fix). */
+/** Maps a pure validation error to user-facing copy (what is wrong + how to fix). */
 fun ValidationError.toMessage(context: Context): String =
     when (this) {
         ValidationError.USERNAME_EMPTY -> {

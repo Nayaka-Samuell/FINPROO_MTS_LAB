@@ -64,7 +64,7 @@ class OtpChallenge private constructor(
 }
 
 /**
- * Holds the single in-flight challenge in process memory only (ARCHITECTURE "Auth"):
+ * Holds the single in-flight challenge in process memory only:
  * if the app process dies, the code is gone and the user logs in again. Main thread only.
  */
 object PendingOtp {

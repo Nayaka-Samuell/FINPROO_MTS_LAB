@@ -33,7 +33,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.time.LocalDate
 
-/** US-06: vehicle details and renting. Only the vehicle id comes in the Intent; the user id comes from the session. */
+/** Vehicle details and renting. Only the vehicle id comes in the Intent; the user id comes from the session. */
 class VehicleDetailActivity : AuthenticatedActivity() {
     private lateinit var binding: ActivityVehicleDetailBinding
     private lateinit var vehicleRepository: VehicleRepository

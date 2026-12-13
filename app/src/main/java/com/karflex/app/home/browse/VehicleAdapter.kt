@@ -14,7 +14,7 @@ import com.karflex.app.data.model.BrowseVehicle
 import com.karflex.app.data.model.Vehicle
 import com.karflex.app.databinding.ItemVehicleBinding
 
-/** Vehicle cards for Browse. A rented-out vehicle gets the solid red card from docs/DESIGN.md. */
+/** Vehicle cards for Browse. A rented-out vehicle gets a solid red card. */
 class VehicleAdapter(
     private val imageLoader: ImageLoader,
     private val onVehicleClick: (Vehicle) -> Unit,

@@ -70,7 +70,7 @@
     <string name="dialog_logout_confirm">Log out</string>
     <string name="dialog_logout_keep">Stay logged in</string>
 
-    <!-- Store location (OpenStreetMap via MapLibre, ADR-011) -->
+    <!-- Store location (OpenStreetMap via MapLibre) -->
     <string name="location_title">Store location</string>
     <string name="location_store_name">KarFlex store</string>
     <string name="location_map_description">Map showing the KarFlex store and the Jabodetabek service area</string>
@@ -120,8 +120,8 @@
     <!-- Register -->
     <string name="register_title">Create your account</string>
     <string name="register_subtitle">It only takes a minute.</string>
-    <string name="register_action">Create account</string>
-    <string name="register_action_loading">Creating account…</string>
+    <string name="register_action">Register</string>
+    <string name="register_action_loading">Registering…</string>
     <string name="register_login_link">Already has an account? Log in here</string>
     <string name="register_success">Account created. Please log in.</string>
 

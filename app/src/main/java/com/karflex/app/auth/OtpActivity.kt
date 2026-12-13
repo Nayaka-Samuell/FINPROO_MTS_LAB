@@ -15,7 +15,7 @@ import com.karflex.app.core.ui.showToast
 import com.karflex.app.core.ui.textValue
 import com.karflex.app.databinding.ActivityOtpBinding
 
-/** US-03: check the SMS code; on success create the session and open Home. */
+/** Check the SMS code; on success create the session and open Home. */
 class OtpActivity : AppCompatActivity() {
     private lateinit var binding: ActivityOtpBinding
 
@@ -98,7 +98,7 @@ class OtpActivity : AppCompatActivity() {
     }
 
     override fun onDestroy() {
-        // Leaving this screen for good (Back or finish) voids the code, per US-03.
+        // Leaving this screen for good (Back or finish) voids the code.
         if (isFinishing) PendingOtp.clear()
         super.onDestroy()
     }

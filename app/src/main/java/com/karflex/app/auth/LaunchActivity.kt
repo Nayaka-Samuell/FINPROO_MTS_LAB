@@ -15,7 +15,7 @@ import kotlinx.coroutines.withContext
 
 /**
  * App entry point with no layout of its own. Shows the splash only while it checks the session,
- * then routes to Home (valid session, user still exists) or Login (US-11).
+ * then routes to Home (valid session, user still exists) or Login.
  *
  * Lint's CustomSplashScreen check is a name heuristic. This activity uses the platform SplashScreen API
  * via core-splashscreen and draws no splash UI itself, which is the pattern that check recommends.

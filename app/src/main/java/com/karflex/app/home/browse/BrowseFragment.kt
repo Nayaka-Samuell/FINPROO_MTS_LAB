@@ -26,7 +26,7 @@ import kotlinx.coroutines.withContext
 import java.time.LocalDate
 
 /**
- * US-05 Browse. Vehicles come from SQLite; the JSON is fetched with Volley only while the table is empty.
+ * Browse. Vehicles come from SQLite; the JSON is fetched with Volley only while the table is empty.
  */
 class BrowseFragment : Fragment() {
     private var binding: FragmentBrowseBinding? = null
@@ -74,7 +74,7 @@ class BrowseFragment : Fragment() {
 
     override fun onResume() {
         super.onResume()
-        // Coming back (e.g. after renting in S-05): refresh from the DB quietly.
+        // Coming back (e.g. after renting): refresh from the DB quietly.
         if (hasLoadedOnce) load(showLoading = false)
     }
 

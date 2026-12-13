@@ -2,7 +2,6 @@ package com.karflex.app.data.db
 
 /**
  * Table and column names, matching the ERD in the project case exactly.
- * See docs/ARCHITECTURE.md "Data model".
  */
 object DbContract {
     const val DATABASE_NAME = "karflex.db"

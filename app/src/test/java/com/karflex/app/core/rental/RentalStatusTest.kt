@@ -11,7 +11,7 @@ class RentalStatusTest {
     private val dec7 = LocalDate.of(2026, 12, 7)
 
     @Test
-    fun `PRD example - start 7 Dec for 1 day completes from 9 Dec`() {
+    fun `example - start 7 Dec for 1 day completes from 9 Dec`() {
         assertFalse(RentalStatus.isCompleted(dec7, 1, dec7))
         assertFalse(RentalStatus.isCompleted(dec7, 1, LocalDate.of(2026, 12, 8)))
         assertTrue(RentalStatus.isCompleted(dec7, 1, LocalDate.of(2026, 12, 9)))

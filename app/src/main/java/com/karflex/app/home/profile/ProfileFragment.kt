@@ -31,7 +31,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-/** US-08: account info plus the way to Rental History, Store Location and Log out. */
+/** Account info plus the way to Rental History, Store Location and Log out. */
 class ProfileFragment : Fragment() {
     private var binding: FragmentProfileBinding? = null
     private lateinit var sessionManager: SessionManager
@@ -144,7 +144,7 @@ class ProfileFragment : Fragment() {
         dialog.getButton(AlertDialog.BUTTON_POSITIVE).setTextColor(ContextCompat.getColor(context, R.color.error))
     }
 
-    /** Clears the session and opens Login as the only screen, so Back cannot return to Home (US-08). */
+    /** Clears the session and opens Login as the only screen, so Back cannot return to Home. */
     private fun logout() {
         sessionManager.clear()
         activity?.openLoginClearingTask()

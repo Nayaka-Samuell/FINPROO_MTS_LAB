@@ -3,11 +3,11 @@ package com.karflex.app.core.rental
 import java.time.LocalDate
 import java.time.format.DateTimeParseException
 
-/** Pure rental date rules (docs/PRD.md "Keputusan Fase 1"). */
+/** Pure rental date rules. */
 object RentalStatus {
     /**
      * A rental is Completed once today is strictly after start date + duration.
-     * Example from the PRD: start 7 Dec, 1 day → still Active on 8 Dec, Completed from 9 Dec.
+     * Example: start 7 Dec, 1 day → still Active on 8 Dec, Completed from 9 Dec.
      */
     fun isCompleted(
         startDate: LocalDate,

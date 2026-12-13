@@ -7,7 +7,7 @@ import com.android.volley.RequestQueue
 import com.android.volley.toolbox.ImageLoader
 import com.android.volley.toolbox.Volley
 
-/** One RequestQueue and one ImageLoader for the whole app (ADR-004). */
+/** One RequestQueue and one ImageLoader for the whole app. */
 object VolleyProvider {
     @Volatile
     private var queue: RequestQueue? = null

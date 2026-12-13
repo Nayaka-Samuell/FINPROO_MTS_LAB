@@ -4,7 +4,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.karflex.app.core.session.SessionManager
 
 /**
- * Base for every screen after login (ARCHITECTURE "Auth" → Guard). Each time the screen comes to the
+ * Base for every screen after login. Each time the screen comes to the
  * front the session limits are re-checked; an invalid session sends the user to Login with a clean task.
  */
 abstract class AuthenticatedActivity : AppCompatActivity() {
@@ -21,7 +21,7 @@ abstract class AuthenticatedActivity : AppCompatActivity() {
     }
 
     /**
-     * The logged-in user's id, always taken from the session and never from an Intent (THREAT_MODEL T-06).
+     * The logged-in user's id, always taken from the session and never from an Intent.
      * Returns null and goes to Login if the session expired in the meantime.
      */
     protected fun requireUserId(): Long? {

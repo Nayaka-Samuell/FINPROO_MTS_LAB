@@ -4,7 +4,7 @@ import android.content.Context
 import androidx.core.content.edit
 
 /**
- * Persists the session in private SharedPreferences (ADR-006). Created only after the OTP passes.
+ * Persists the session in private SharedPreferences. Created only after the OTP passes.
  * Reads are cheap and safe on the main thread.
  */
 class SessionManager(

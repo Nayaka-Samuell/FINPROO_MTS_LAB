@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Component styles built on the design tokens. Source of truth: docs/DESIGN.md -->
+<!-- Component styles built on the design tokens. -->
 <resources>
     <!-- Default for plain TextViews: body text in Plus Jakarta Sans. A layout's own textAppearance still wins. -->
     <style name="Widget.KarFlex.TextView" parent="Widget.AppCompat.TextView">

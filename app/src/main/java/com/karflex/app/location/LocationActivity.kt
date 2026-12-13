@@ -28,7 +28,7 @@ import org.maplibre.android.maps.Style
 import kotlin.math.ceil
 import kotlin.math.max
 
-/** US-10: store location on OpenStreetMap (ADR-011), with the Jabodetabek service area. */
+/** Store location on OpenStreetMap, with the Jabodetabek service area. */
 class LocationActivity : AuthenticatedActivity() {
     private lateinit var binding: ActivityLocationBinding
 

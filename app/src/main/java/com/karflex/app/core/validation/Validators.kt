@@ -32,7 +32,7 @@ sealed interface DurationInput {
 
 /**
  * Pure input rules (no Android imports) so they can be unit tested on the JVM.
- * Limits are agreed in docs/PRD.md US-01 and the S-01 plan.
+ * Limits: username 3–30 chars, password 6–64 chars, phone 10–15 digits, rental 1–365 days.
  */
 object Validators {
     const val USERNAME_MIN = 3
@@ -107,7 +107,7 @@ object Validators {
         }
 
     /**
-     * Rental duration in days (US-06/US-07): digits only, 1–365. Parsed without toInt() overflow,
+     * Rental duration in days: digits only, 1–365. Parsed without toInt() overflow,
      * so "99999999999" is "too long", not a crash; "007" is 7.
      */
     fun parseDuration(raw: String): DurationInput {

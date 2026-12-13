@@ -2,7 +2,7 @@ package com.karflex.app.core.settings
 
 import androidx.appcompat.app.AppCompatDelegate
 
-/** App theme choice (US-12). Stored as [storageValue]; shown in this order in the picker. */
+/** App theme choice. Stored as [storageValue]; shown in this order in the picker. */
 enum class ThemeMode(
     val storageValue: String,
     val nightMode: Int,

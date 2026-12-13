@@ -22,7 +22,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.time.LocalDate
 
-/** US-09: all of the user's rentals, newest first, filterable by vehicle name. */
+/** All of the user's rentals, newest first, filterable by vehicle name. */
 class RentalHistoryActivity : AuthenticatedActivity() {
     private lateinit var binding: ActivityRentalHistoryBinding
     private lateinit var adapter: HistoryAdapter

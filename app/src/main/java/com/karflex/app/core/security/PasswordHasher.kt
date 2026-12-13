@@ -8,7 +8,7 @@ import javax.crypto.SecretKeyFactory
 import javax.crypto.spec.PBEKeySpec
 
 /**
- * PBKDF2-HMAC-SHA256 password hashing (ADR-005), using only the platform's javax.crypto.
+ * PBKDF2-HMAC-SHA256 password hashing, using only the platform's javax.crypto.
  * Stored format: `pbkdf2$<iterations>$<saltBase64>$<hashBase64>`.
  * Slow by design: call from a background thread.
  */

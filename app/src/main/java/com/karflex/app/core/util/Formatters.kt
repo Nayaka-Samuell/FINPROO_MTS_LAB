@@ -4,9 +4,9 @@ import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import java.util.Locale
 
-/** Display formats from docs/DESIGN.md. Pure Kotlin so output is identical on every Android version. */
+/** Display formats used across the UI. Pure Kotlin so output is identical on every Android version. */
 object Formatters {
-    // UI copy is English (docs/DESIGN.md), so month names are too, whatever the device language.
+    // UI copy is English, so month names are too, whatever the device language.
     private val dateFormat = DateTimeFormatter.ofPattern("d MMM yyyy", Locale.ENGLISH)
 
     /** 2026-12-07 → "7 Dec 2026". */

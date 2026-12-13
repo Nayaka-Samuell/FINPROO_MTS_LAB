@@ -18,7 +18,7 @@ class LoginAuthenticator(
     ): User? {
         val credentials = findCredentials(username)
         // Always run one PBKDF2 verify, even for unknown usernames, so response time
-        // does not reveal which usernames exist (THREAT_MODEL T-03).
+        // does not reveal which usernames exist.
         val matches = PasswordHasher.verify(password, credentials?.passwordHash ?: dummyHash)
         return if (credentials != null && matches) credentials.user else null
     }

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Design tokens: typography. Source of truth: docs/DESIGN.md -->
+<!-- Design tokens: typography. -->
 <resources>
     <style name="TextAppearance.KarFlex.Xs" parent="TextAppearance.Material3.LabelMedium">
         <item name="fontFamily">@font/plus_jakarta_sans_medium</item>

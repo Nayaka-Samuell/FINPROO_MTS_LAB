@@ -8,7 +8,7 @@ import java.net.URI
 import java.net.URISyntaxException
 
 /**
- * Parses the third-party vehicle JSON (ARCHITECTURE "API contract") and validates every item (T-10).
+ * Parses the third-party vehicle JSON and validates every item.
  * Invalid items are skipped instead of failing the whole list. Malformed JSON gives an empty list.
  */
 object VehicleJsonParser {

@@ -49,7 +49,7 @@
 
     <style name="Theme.KarFlex" parent="Base.Theme.KarFlex" />
 
-    <!-- Splash for LaunchActivity (core-splashscreen, ADR-010). Colors flip in dark mode via values-night. -->
+    <!-- Splash for LaunchActivity (core-splashscreen). Colors flip in dark mode via values-night. -->
     <style name="Theme.KarFlex.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/background</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>

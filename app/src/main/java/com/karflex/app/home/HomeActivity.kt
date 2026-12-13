@@ -39,7 +39,9 @@ class HomeActivity : AuthenticatedActivity() {
         binding.homeBottomNav.setOnItemReselectedListener { }
 
         if (savedInstanceState == null) {
-            binding.homeBottomNav.selectedItemId = R.id.nav_browse
+            // Browse is already the checked item by default, so setting selectedItemId would count as a
+            // reselect and never load the tab. Show it directly instead.
+            showTab(R.id.nav_browse)
         }
     }
 

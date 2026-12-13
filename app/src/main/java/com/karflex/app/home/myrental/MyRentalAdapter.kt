@@ -12,7 +12,7 @@ import com.karflex.app.data.model.RentalWithVehicle
 import com.karflex.app.databinding.ItemMyRentalBinding
 import com.karflex.app.databinding.ViewVehicleThumbnailBinding
 
-/** Active rental cards with Update and Cancel actions (US-07). */
+/** Active rental cards with Update and Cancel actions. */
 class MyRentalAdapter(
     private val imageLoader: ImageLoader,
     private val onUpdate: (RentalWithVehicle) -> Unit,
