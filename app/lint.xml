@@ -2,6 +2,10 @@
 <lint>
     <!-- Android Studio Quail 1 ships AGP 9.2.x; newer AGP needs a newer IDE, which the course forbids. -->
     <issue id="AndroidGradlePluginVersion" severity="ignore" />
+    <!-- OkHttp is pinned to the 4.x line MapLibre 13.8.0 is built against (ADR-011); only OkHttp is exempt. -->
+    <issue id="NewerVersionAvailable">
+        <ignore regexp="okhttp" />
+    </issue>
     <!-- Design tokens are defined up front (docs/DESIGN.md) and used as slices land. Only token files are exempt. -->
     <issue id="UnusedResources">
         <ignore path="src/main/res/values/colors.xml" />

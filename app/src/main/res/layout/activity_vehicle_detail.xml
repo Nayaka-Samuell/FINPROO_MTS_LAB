@@ -126,6 +126,19 @@
                         android:textColor="@color/text_secondary" />
                 </LinearLayout>
 
+                <!-- Service area (user decision 2026-12-08): info only, no location permission. -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_3"
+                    android:drawablePadding="@dimen/space_1"
+                    android:gravity="center_vertical"
+                    android:text="@string/service_area_notice"
+                    android:textAppearance="@style/TextAppearance.KarFlex.Sm"
+                    android:textColor="@color/text_secondary"
+                    app:drawableStartCompat="@drawable/ic_location_on"
+                    app:drawableTint="@color/primary" />
+
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"

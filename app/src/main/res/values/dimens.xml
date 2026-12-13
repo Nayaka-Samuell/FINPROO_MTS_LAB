@@ -30,6 +30,8 @@
     <dimen name="avatar_size">64dp</dimen>
     <dimen name="status_dot_size">8dp</dimen>
     <dimen name="menu_item_height">56dp</dimen>
+    <dimen name="map_marker_pin_size">40dp</dimen>
+    <dimen name="map_marker_halo_width">3dp</dimen>
     <dimen name="skeleton_line_height">16dp</dimen>
     <dimen name="skeleton_line_width_short">120dp</dimen>
 

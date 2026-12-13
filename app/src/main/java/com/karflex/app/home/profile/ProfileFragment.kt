@@ -20,11 +20,12 @@ import com.karflex.app.data.model.User
 import com.karflex.app.data.user.UserRepository
 import com.karflex.app.databinding.FragmentProfileBinding
 import com.karflex.app.history.RentalHistoryActivity
+import com.karflex.app.location.LocationActivity
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-/** US-08: account info plus the way to Rental History, Store Location (S-08) and Log out. */
+/** US-08: account info plus the way to Rental History, Store Location and Log out. */
 class ProfileFragment : Fragment() {
     private var binding: FragmentProfileBinding? = null
     private lateinit var sessionManager: SessionManager
@@ -49,7 +50,9 @@ class ProfileFragment : Fragment() {
         viewBinding.profileMenuHistory.setOnClickListener {
             startActivity(Intent(requireContext(), RentalHistoryActivity::class.java))
         }
-        // Store location opens the map screen once it lands in S-08.
+        viewBinding.profileMenuLocation.setOnClickListener {
+            startActivity(Intent(requireContext(), LocationActivity::class.java))
+        }
         viewBinding.profileMenuLogout.setOnClickListener { confirmLogout() }
         loadUser()
     }

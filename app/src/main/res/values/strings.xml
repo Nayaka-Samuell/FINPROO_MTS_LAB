@@ -65,6 +65,15 @@
     <string name="dialog_logout_confirm">Log out</string>
     <string name="dialog_logout_keep">Stay logged in</string>
 
+    <!-- Store location (OpenStreetMap via MapLibre, ADR-011) -->
+    <string name="location_title">Store location</string>
+    <string name="location_store_name">KarFlex store</string>
+    <string name="location_map_description">Map showing the KarFlex store and the Jabodetabek service area</string>
+    <string name="location_loading">Loading map</string>
+    <string name="location_load_failed">Map couldn\'t load. Check your connection.</string>
+    <string name="location_osm_attribution">© OpenStreetMap contributors</string>
+    <string name="service_area_notice">Rentals available in Jabodetabek only</string>
+
     <!-- Rental history -->
     <string name="history_title">Rental history</string>
     <string name="history_search_hint">Search by vehicle name</string>

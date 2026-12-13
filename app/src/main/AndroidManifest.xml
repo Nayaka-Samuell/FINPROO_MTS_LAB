@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- Volley (vehicle JSON + images). Maps key comes in the Location slice. -->
+    <!-- Volley (vehicle JSON + images) and OpenStreetMap tiles. No API keys are used. -->
     <uses-permission android:name="android.permission.INTERNET" />
     <!-- OTP by SMS (required by the case). Requested at runtime when the user taps Log in. -->
     <uses-permission android:name="android.permission.SEND_SMS" />
@@ -53,6 +53,9 @@
             android:name=".history.RentalHistoryActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".location.LocationActivity"
+            android:exported="false" />
         <activity
             android:name=".vehicle.VehicleDetailActivity"
             android:exported="false"
