@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Component styles built on the design tokens. Source of truth: docs/DESIGN.md -->
 <resources>
+    <!-- Default for plain TextViews: body text in Plus Jakarta Sans. A layout's own textAppearance still wins. -->
+    <style name="Widget.KarFlex.TextView" parent="Widget.AppCompat.TextView">
+        <item name="android:textAppearance">@style/TextAppearance.KarFlex.Base</item>
+    </style>
+
     <!-- Logo mark + "KarFlex" wordmark as a single TextView. -->
     <style name="Widget.KarFlex.Wordmark" parent="">
         <item name="android:layout_width">wrap_content</item>

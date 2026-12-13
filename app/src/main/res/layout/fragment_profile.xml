@@ -100,6 +100,18 @@
                     style="@style/Widget.KarFlex.MenuItem"
                     android:text="@string/profile_menu_location"
                     app:drawableStartCompat="@drawable/ic_location_on" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/stroke_card"
+                    android:background="@color/divider" />
+
+                <!-- Text is set in code: "Theme" plus the current choice on a second line. -->
+                <TextView
+                    android:id="@+id/profile_menu_theme"
+                    style="@style/Widget.KarFlex.MenuItem"
+                    android:paddingVertical="@dimen/space_2"
+                    app:drawableStartCompat="@drawable/ic_dark_mode" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
